@@ -883,8 +883,13 @@
     .cm-telegram:hover { transform: translateY(-2px) scale(.625); background: #1686bd; }
     .cm-telegram:focus-visible { outline: 3px solid #10254f; outline-offset: 4px; }
     .cm-telegram svg { width: 24px; height: 24px; flex: 0 0 auto; }
+    @media (min-width: 641px) and (max-width: 1024px) {
+      .cm-telegram { transform: scale(.78125); }
+      .cm-telegram:hover { transform: translateY(-2px) scale(.78125); }
+    }
     @media (max-width: 640px) {
-      .cm-telegram { right: 12px; bottom: 121px; min-height: 48px; padding: 0 14px; font-size: .82rem; }
+      .cm-telegram { right: 12px; bottom: 121px; min-height: 48px; padding: 0 14px; font-size: .82rem; transform: scale(.9375); }
+      .cm-telegram:hover { transform: translateY(-2px) scale(.9375); }
     }
   </style>
 </head>
